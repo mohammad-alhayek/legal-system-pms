@@ -111,47 +111,6 @@ Instead, it relies on Gemini API and Google Search Grounding to search online in
 | Ahmad Osama Alsharawneh | Backend Developer & Testing |
 | Asmaa Sa’di Abu Nemeh | Frontend Developer |
 | Sohaib Ala Elhaj | Documentation |
-
-## Project Timeline
-
-| Milestone | Date |
-|---|---|
-| Project Start | December 8, 2026 |
-| Part A – Project Initiation | December 11, 2026 |
-| Part B – Planning Process | December 25, 2026 |
-| Part C – Schedule Management | January 15, 2027 |
-| Planned Project Finish | February 8, 2027 |
-
-## Estimated Budget
-
-| Item | Estimated Cost |
-|---|---:|
-| Initial Development & Setup | 50 JOD |
-| Hosting | 72 JOD/year |
-| Domain | 12 JOD/year |
-| Gemini API & Google Search Grounding | 96 JOD/year |
-| **Estimated First-Year Total** | **230 JOD** |
-
-*All costs are preliminary team estimates and may change depending on actual usage and service provider pricing.*
-
-## Project Status
-
-Academic software engineering project currently undergoing planning and development.
-
-Features and implementation details will be updated as development progresses.
-
-## Project Documentation
-
-Project management documents and development materials are maintained in this repository.
-
-## Sustainable Development Goal
-
-This project supports:
-
-**SDG 16 – Peace, Justice and Strong Institutions**
-
-By improving access to understandable legal information and promoting public legal awareness.
-
 ---
 
 **Jordan Legal AI Assistant**
